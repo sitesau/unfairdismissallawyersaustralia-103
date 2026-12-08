@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1138,
+  "structure": "umbrella",
+  "slug": "unfairdismissallawyersaustralia-103",
+  "project": "unfair-dismissal-lawyers-pros-and-cons-7d44d08c2a6f308775bdb7ea",
+  "parent_t1_ref": "unfairdismissallawyersaustralia-151",
+  "node_role": "feeder",
+  "money_target": "unfairdismissallawyersaustralia.com.au",
+  "primary_kw": "unfair dismissal lawyers pros and cons",
+  "intended_url": "http://unfair-dismissal-lawyers-pros-and-cons-7d44d08c2a6f308775bdb7ea.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "9f794fc392c6be5b",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/unfairdismissallawyersaustralia-151/",
+      "anchor": "this unfair dismissal lawyers guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
